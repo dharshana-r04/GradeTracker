@@ -1,0 +1,4 @@
+Total Students: 2
+Average Score: 87.00
+Highest Score: 89
+Lowest Score: 85
